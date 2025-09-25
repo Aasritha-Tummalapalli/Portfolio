@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tummalapalli Aasritha - Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
+.w3-row-padding img {margin-bottom: 12px}
+/* Sidebar */
+.w3-sidebar {width: 120px;background: #f1f1f1;}
+/* Page content margin */
+#main {margin-left: 120px}
+/* Responsive */
+@media only screen and (max-width: 600px) {#main {margin-left: 0}}
+</style>
+</head>
+<body class="w3-light-grey">
+
+<!-- Top Navbar (Right-Aligned) -->
+<div class="w3-top">
+  <div class="w3-bar w3-light-grey w3-padding" style="display: flex; justify-content: flex-end; background-color: rgb(247, 247, 247);">
+    <a href="#home" class="w3-bar-item w3-button" style="background-color: rgb(247, 247, 247); color: black;" onclick="scrollToHome(event)">HOME</a>
+    <a href="#about" class="w3-bar-item w3-button" style="background-color: rgb(247, 247, 247); color: black;">SKILLS</a>
+    <a href="#education" class="w3-bar-item w3-button" style="background-color: rgb(247, 247, 247); color: black;">EDUCATION </a>
+    <a href="#projects" class="w3-bar-item w3-button" style="background-color: rgb(247, 247, 247); color: black;">PROJECT</a>
+    <a href="#achievements" class="w3-bar-item w3-button" style="background-color: rgb(247, 247, 247); color: black;">ACHIEVEMENTS</a>
+    <a href="#contact" class="w3-bar-item w3-button" style="background-color: rgb(247, 247, 247); color: black;">CONTACT</a>
+  </div>
+</div>
+
+<script>
+function scrollToHome(event) {
+  event.preventDefault(); // prevent default jump
+  // Check if we're already at top
+  if (window.scrollY !== 0) {
+    window.scrollTo({ top: 0, behavior: 'smooth' }); // smooth scroll to top
+  }
+}
+</script>
+
+
+
+
+<!-- Page Content -->
+<div id="main" style="display: flex; justify-content: center; align-items: center; height: 100vh; padding: 0 20px; box-sizing: border-box;">
+
+  <!-- Header + About on Left, Image on Right -->
+  <header class="w3-container w3-padding-32" id="home">
+    <div class="w3-row" style="align-items: center;">
+      <!-- Left: Text Content (Intro + About + Resume) -->
+<div class="w3-col m6 w3-padding-large" style="text-align: left;">
+  <h1 class="w3-xxlarge">Hi, I'm <span class="w3-text-teal">Tummalapalli Aasritha</span></h1>
+  <p>Web Development & Cybersecurity Enthusiast</p>
+  <hr style="width:200px" class="w3-opacity">
+  <h5>I am passionate about web development and cybersecurity, seeking opportunities where I can
+     create web applications with xsecure, user-friendly applications while continuing to grow and face
+     new challenges.</h5>
+
+  <!-- Resume Button -->
+  <p style="margin-top:20px;">
+    <a href="C:\Users\DELL\OneDrive\Desktop\resume\Full Page.pdf" target="_blank" 
+       class="w3-button w3-teal w3-round-large w3-hover-dark-grey">
+       View Resume
+    </a>
+  </p>
+</div>
+
+
+      <!-- Right: Image -->
+      <div class="w3-col m6 w3-padding-large w3-center">
+        <img src="C:\Users\DELL\OneDrive\Desktop\portfolioimg.jpg" 
+             alt="profile photo" 
+             class="w3-image" 
+             style="max-width:100%; width:400px; height:400px; border-radius:50%; object-fit: cover; box-sizing: border-box;">
+      </div>
+    </div>
+  </header>
+
+</div>
+
+
+
+
+ <!-- Skills -->
+<div id="about" class="w3-content w3-padding-64" style="text-align:center; padding-top:120px; margin-top: 50px;">
+  <h2 class="w3-text-teal" style="margin-bottom:70px;">Skills</h2>
+
+  <div class="w3-row-padding" style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px;">
+
+    <!-- Skill Card 1: Java -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java" style="width:60px; margin-bottom:10px;">
+      <h4>Java</h4>
+    </div>
+
+    <!-- Skill Card 2: HTML -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML" style="width:60px; margin-bottom:10px;">
+      <h4>HTML</h4>
+    </div>
+
+    <!-- Skill Card 3: CSS -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS" style="width:60px; margin-bottom:10px;">
+      <h4>CSS</h4>
+    </div>
+
+    <!-- Skill Card 4: React JS -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="React" style="width:60px; margin-bottom:10px;">
+      <h4>React JS</h4>
+    </div>
+
+    <!-- Skill Card 5: SQL -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png" alt="SQL" style="width:60px; margin-bottom:10px;">
+      <h4>SQL</h4>
+    </div>
+
+    <!-- Skill Card 6: MongoDB -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn.iconscout.com/icon/free/png-256/mongodb-4-1175139.png" alt="MongoDB" style="width:60px; margin-bottom:10px;">
+      <h4>MongoDB</h4>
+    </div>
+
+    <!-- Skill Card 7: Cryptography -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Cryptography" style="width:60px; margin-bottom:10px;">
+      <h4>Cryptography</h4>
+    </div>
+
+    <!-- Skill Card 8: Network Security -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:150px; max-width:180px; padding:20px; background-color:#f1f1f1;">
+      <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Network Security" style="width:60px; margin-bottom:10px;">
+      <h4>Network Security</h4>
+    </div>
+
+  </div>
+</div>
+
+
+
+<!-- Education -->
+<div id="education" class="w3-padding-64 w3-content" 
+     style="text-align:center; padding-top:50px; display:flex; flex-direction:column; justify-content:center; align-items:center; min-height:100vh;">
+  <h2 class="w3-text-teal" style="margin-bottom:10px;">Education</h2>
+
+  <div class="w3-row-padding" style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px;">
+
+    <!-- Education Card 1 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" style="flex:1; min-width:250px; max-width:300px; background-color:#f1f1f1; padding:20px;">
+      <h4>Bachelor of Technology</h4>
+      <p><b>College:</b>Shri Vishnu Engineering College For Women</p>
+      <p><b>Branch:</b> Cyber Security</p>
+      <p><b>Year:</b> 2023 - 2026</p>
+    </div>
+
+    <!-- Education Card 2 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" style="flex:1; min-width:250px; max-width:300px; background-color:#f1f1f1; padding:20px;">
+      <h4>Diploma</h4>
+      <p><b>School:</b>AANM & VVRSR POLYTECHNIC, GUDLAVALLERU</p>
+      <p><b>Branch:</b> Computer Science</p>
+      <p><b>Year:</b> 2020 - 2023</p>
+    </div>
+
+    <!-- Education Card 3 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" style="flex:1; min-width:250px; max-width:300px; background-color:#f1f1f1; padding:20px;">
+      <h4>High School</h4>
+      <p><b>School:</b>Ravindra Bharathi School, Gudivada</p>
+      <p><b>Board:</b> State Board</p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  // Scroll Education section to center of viewport when clicked
+  document.querySelector('a[href="#education"]').addEventListener('click', function(e) {
+    e.preventDefault();
+    const section = document.getElementById('education');
+    const sectionTop = section.getBoundingClientRect().top + window.scrollY;
+    const scrollTo = sectionTop - (window.innerHeight / 2) + (section.offsetHeight / 2);
+    window.scrollTo({ top: scrollTo, behavior: 'smooth' });
+  });
+</script>
+
+
+<!-- Projects -->
+<div class="w3-padding-64 w3-content" id="projects">
+  <h2 class="w3-text-teal">Projects</h2>
+  <hr style="width:200px" class="w3-opacity">
+
+  <div class="w3-row-padding w3-row-flex">
+
+    <!-- Project 1 -->
+    <div class="w3-col m6 l4 w3-margin-bottom" style="display:flex;">
+      <div class="w3-card w3-hover-shadow w3-animate-zoom w3-round-large" style="flex:1; display:flex; flex-direction:column; min-height:350px;">
+        <div class="w3-container w3-teal w3-round-top">
+          <h4>WebShell Detection</h4>
+        </div>
+        <div class="w3-container" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+          <p>Detects malicious files using VirusTotal API with quarantine folder & history.</p>
+          <p><b>Tech:</b> Python, Flask, JS</p>
+          <p><a href="https://github.com/Aasritha-Tummalapalli/WebShell-Detection.git" target="_blank" class="w3-button w3-teal w3-round">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="w3-col m6 l4 w3-margin-bottom" style="display:flex;">
+      <div class="w3-card w3-hover-shadow w3-animate-zoom w3-round-large" style="flex:1; display:flex; flex-direction:column; min-height:350px;">
+        <div class="w3-container w3-teal w3-round-top">
+          <h4>Age,Gender and Emotion Recognition</h4>
+        </div>
+        <div class="w3-container" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+          <p>This project is used to guess the age, gender and emotion of human using their face.</p>
+          <p><b>Tech:</b> TensorFlow, OpenCV</p>
+          <p><a href="https://github.com/Aasritha-Tummalapalli/Age-detection.git" target="_blank" class="w3-button w3-teal w3-round">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="w3-col m6 l4 w3-margin-bottom" style="display:flex;">
+      <div class="w3-card w3-hover-shadow w3-animate-zoom w3-round-large" style="flex:1; display:flex; flex-direction:column; min-height:350px;">
+        <div class="w3-container w3-teal w3-round-top">
+          <h4>Steganography Analysis</h4>
+        </div>
+        <div class="w3-container" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+          <p>This project is used to hide the message inside another message to ensure confidentiality and integrity.</p>
+          <p><b>Tech:</b> Python, Pillow, OpenCV</p>
+          <p><a href="https://github.com/Aasritha-Tummalapalli/message-encryption-decryption.git" target="_blank" class="w3-button w3-teal w3-round">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 4 Centered -->
+    <div class="w3-col m6 l4 w3-margin-bottom w3-margin-auto" style="display:flex;">
+      <div class="w3-card w3-hover-shadow w3-animate-zoom w3-round-large" style="flex:1; display:flex; flex-direction:column; min-height:350px;">
+        <div class="w3-container w3-teal w3-round-top">
+          <h4>Zero Hunger Donation Website</h4>
+        </div>
+        <div class="w3-container" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+          <p>Donation platform for food, money & essentials to support communities.</p>
+          <p><b>Tech:</b> HTML, CSS, JS</p>
+          <p><a href="https://github.com/Aasritha-Tummalapalli/zero-hunger.git" target="_blank" class="w3-button w3-teal w3-round">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Achievements -->
+<div id="achievements" class="w3-content w3-padding-64" style="text-align:center; padding-top:50px;">
+  <h2 class="w3-text-teal" style="margin-bottom:30px;">Achievements</h2>
+
+  <div class="w3-row-padding" style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px;">
+
+    <!-- Achievement 1 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:250px; max-width:300px; padding:20px; background-color:#f1f1f1;">
+      <h4>Hackathon Participation</h4>
+      <hr style="border: 1px solid #009688; margin:10px 0;">
+      <p>Created a web project using HTML, CSS, and JavaScript: <b>Zero Hunger</b>.</p>
+      <p><i>Year: 2023</i></p>
+    </div>
+
+    <!-- Achievement 2 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:250px; max-width:300px; padding:20px; background-color:#f1f1f1;">
+      <h4>Appathon Participation</h4>
+      <hr style="border: 1px solid #009688; margin:10px 0;">
+      <p>Developed a Quiz Application as part of the event.</p>
+      <p><i>Year: 2023</i></p>
+    </div>
+
+    <!-- Achievement 3 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:250px; max-width:300px; padding:20px; background-color:#f1f1f1;">
+      <h4>Mentor</h4>
+      <hr style="border: 1px solid #009688; margin:10px 0;">
+      <p>Conducted a Cybersecurity Workshop for juniors in our college.</p>
+      <p><i>Year: 2024</i></p>
+    </div>
+
+    <!-- Achievement 4 -->
+    <div class="w3-card w3-hover-shadow w3-round-large" 
+         style="flex:1; min-width:250px; max-width:300px; padding:20px; background-color:#f1f1f1;">
+      <h4>ISTE Project</h4>
+      <hr style="border: 1px solid #009688; margin:10px 0;">
+      <p>Participated in ISTE project exhibition and showcased my <b>Zero Hunger</b> project.</p>
+      <p><i>Year: 2024</i></p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Contact -->
+<div id="contact" style="display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; padding: 70px 20px; box-sizing: border-box;">
+
+  <h2 class="w3-text-teal" style="text-align: center; margin-bottom: 10px;">Contact Me</h2>
+  <hr style="width:200px; border:1px solid #008080; margin-bottom: 40px;">
+
+  <div style="display: flex; align-items: center; margin-bottom: 20px; font-size: 18px; color: #333;">
+    <i class="fa fa-envelope fa-fw w3-text-teal w3-xlarge" style="margin-right: 15px;"></i>
+    tummalapalliaasritha@gmail.com
+  </div>
+
+  <div style="display: flex; align-items: center; margin-bottom: 20px; font-size: 18px; color: #333;">
+    <i class="fa fa-github fa-fw w3-text-teal w3-xlarge" style="margin-right: 15px;"></i>
+    <a href="https://github.com/TummalapalliAasritha" target="_blank" style="color:#008080; text-decoration:none;">github.com/TummalapalliAasritha</a>
+  </div>
+
+  <div style="display: flex; align-items: center; margin-bottom: 20px; font-size: 18px; color: #333;">
+    <i class="fa fa-linkedin fa-fw w3-text-teal w3-xlarge" style="margin-right: 15px;"></i>
+    <a href="https://www.linkedin.com/in/tummalapalli-aasritha-3712002a6/" target="_blank" style="color:#008080; text-decoration:none;">linkedin.com/in/tummalapalli-aasritha</a>
+  </div>
+
+</div>
+
+
+</div>
+<!-- END PAGE CONTENT -->
+
+</body>
+</html>
